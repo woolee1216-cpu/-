@@ -3458,7 +3458,7 @@ function toFloat(s) {
 // 없으면 전역 기본값(costRatePct)을 사용한다. 택배비도 동일한 방식(전역 기본값 + 상품별 덮어쓰기).
 // 마진 = 내판매가 − 원가 − (내판매가 × 수수료율%) − 택배비
 let costRatePct           = 85;    // 전역 기본 원가율(%) — 공장도가 대비 할인율
-let feeRatePct            = 2.49;  // 핑수수료율(%)
+let feeRatePct            = 3.9;   // 핑수수료율(%) — 2026-08 이후 3.9%
 let shippingCostDefault   = 0;     // 전역 기본 택배비(원)
 let costRateOverrides     = {};    // { "tire_id__dot": 원가율(%) } — 상품별 오버라이드
 let shippingCostOverrides = {};    // { "tire_id__dot": 택배비(원) } — 상품별 오버라이드
@@ -8126,7 +8126,7 @@ function showMarginSettings() {
             value="${feeRatePct}" style="width:64px;text-align:right;border:1px solid #d1d5db;border-radius:4px;padding:2px 5px;">
         </label>
         <div style="color:#9ca3af;font-size:10px;margin-top:2px;">
-          마진 계산 시 판매가에서 이 비율만큼 수수료로 차감합니다. (예: 2.49 → 2.49%)
+          마진 계산 시 판매가에서 이 비율만큼 수수료로 차감합니다. (예: 3.9 → 3.9%)
         </div>
       </div>
       <div style="margin-bottom:10px;">
